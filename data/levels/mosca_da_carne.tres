@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=7 format=3 uid="uid://c81ff00kub763"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_rmnd2"]
+[ext_resource type="Texture2D" uid="uid://b2cympyeqww04" path="res://assets/images/photos/mosca_carne.jpeg" id="2_icj4x"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_u6x3q"]
+[ext_resource type="Texture2D" uid="uid://b3vdr1huhcqyd" path="res://assets/images/photos/larva_mosca_carne.jpeg" id="3_icj4x"]
+
+[sub_resource type="Resource" id="Resource_rmnd2"]
+script = ExtResource("1_rmnd2")
+image_title = "MOSCA DA CARNE"
+subtitle = "ADULTO"
+image = ExtResource("2_icj4x")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[sub_resource type="Resource" id="Resource_8d2t5"]
+script = ExtResource("1_rmnd2")
+image_title = "MOSCA DA CARNE"
+subtitle = "LARVA"
+image = ExtResource("3_icj4x")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_u6x3q")
+title = "MOSCA DA CARNE"
+description = "A MOSCA DA CARNE, PERTENCENTE AO GÊNERO SARCOPHAGA, PELO MOTIVO DE DEPOSITAR LARVAS EM CARNES EM DECOMPOSIÇÃO, FERIDAS ABERTAS E OUTROS MATERIAIS ORGÂNICOS.
+SUA IMPORTÂNCIA DESSE TIPO DE MIÍASE ESTÁ RELACIONADA A ENTOMOLOGIA FORENSE. SUAS LARVAS SÃO USADAS EM INVESTIGAÇÕES FORENSES PARA ESTIMAR O TEMPO DE MORTE (INTERVALO PÓS-MORTE) EM CASOS DE CADÁVERES EM DECOMPOSIÇÃO. AS LARVAS E O ESTÁGIO DE DESENVOLVIMENTO PODEM FORNECER INFORMAÇÕES VALIOSAS PARA OS INVESTIGADORES.
+
+CARACTERÍSTICA DO ADULTO: APRESENTAM COR ACINZENTADA, SENDO QUE O MESOTÓRAX POSSUI TRÊS FAIXAS NEGRAS LONGITUDINAIS.
+
+CARACTERÍSTICAS DA LARVA:
+CORPO CILÍNDRICO E SEGMENTADO, DE COLORAÇÃO AMARELO CLARO, PODENDO CHEGAR ATÉ 15MM."
+images = Array[ExtResource("1_rmnd2")]([SubResource("Resource_rmnd2"), SubResource("Resource_8d2t5")])
+puzzle_hint = "NOS CENÁRIOS SOMBRIOS, ONDE A VERDADE ESPREITA,
+UM PEQUENO DETETIVE, CUJA PRESENÇA É ELEITA.
+NA CENA DO CRIME, UMA TESTEMUNHA OCULAR,
+COM O SEU CICLO DE VIDA, TUDO PODE REVELAR.
+NA MEDICINA FORENSE, NADA PODE OCULTAR.
+DE QUEM ESTAMOS FALANDO? CONSEGUE ADIVINHAR?"
+answer = "MOSCA DA CARNE"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://dxljfff6u0rqk"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_ed75y"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_jn1k5"]
+[ext_resource type="Texture2D" uid="uid://dg36u8uk4at10" path="res://assets/images/photos/flebotomo.jpeg" id="2_mnjlg"]
+
+[sub_resource type="Resource" id="Resource_ed75y"]
+script = ExtResource("1_ed75y")
+image_title = "FLEBÓTOMO"
+image = ExtResource("2_mnjlg")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_jn1k5")
+title = "FLEBÓTOMO"
+description = "TAMBÉM CONHECIDO COMO MOSQUITO-PALHA, CORCUNDINHA OU BIRIGUI. ESSE VETOR BIOLÓGICO É UM INSETO PEQUENO, COM CERCA DE 3 MM DE COMPRIMENTO. POSSUI UM CORPO COBERTO POR INTENSA PILOSIDADE, UM TÓRAX ARQUEADO (CORCUNDA), PERNAS LONGAS E ASAS COM FORMATO DE LANÇA, QUE PERMANECEM ERETAS MESMO DURANTE O POUSO.
+
+NA IMAGEM À ESQUERDA ESTÁ A FÊMEA E À DIREITA O MACHO. A FÊMEA É O VETOR BIOLÓGICO DA \"LEISHMANIA\", O AGENTE CAUSADOR DA LEISHMANIOSE."
+images = Array[ExtResource("1_ed75y")]([SubResource("Resource_ed75y")])
+puzzle_hint = "SOU PEQUENO E LIGEIRO, DE MOSQUITO-PALHA PODEM ME CHAMAR.
+NA CALADA DA NOITE, MANHÃZINHA OU A TARDINHA, POSSO A LEISHMANIA ESPALHAR.
+NA FLORESTA OU NO QUINTAL, DOU UM TOM DO LUGAR
+VOU EM BUSCA DE SANGUE COM MINHA MÚSICA A CANTAR."
+answer = "FLEBOTOMO"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

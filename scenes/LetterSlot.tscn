@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://b60e80klwf7b2"]
+
+[ext_resource type="Script" uid="uid://jhrx5dfdm12q" path="res://scripts/letter_slot.gd" id="1_5hlmn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5hlmn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5hlmn"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="LetterSlot" type="PanelContainer"]
+offset_right = 1155.0
+offset_bottom = 651.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_5hlmn")
+script = ExtResource("1_5hlmn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer"]
+custom_minimum_size = Vector2(20, 50)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5hlmn")
+
+[node name="LetterLabel" type="Label" parent="VBoxContainer/PanelContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="SymbolIcon" type="TextureRect" parent="VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6

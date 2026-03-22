@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://7y55m6an4jxi"]
+
+[ext_resource type="Script" uid="uid://d0tfnkhjtgfdw" path="res://scripts/alphabet_keyboard.gd" id="1_5bnqe"]
+
+[node name="AlphabetKeyboard" type="PanelContainer"]
+offset_left = 7.0
+offset_top = 9.0
+offset_right = 1151.0
+offset_bottom = 281.0
+script = ExtResource("1_5bnqe")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 2

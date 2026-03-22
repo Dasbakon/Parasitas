@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://c4m6tsaiwafv6"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_84qko"]
+[ext_resource type="Texture2D" uid="uid://bkm2acjnmg68a" path="res://assets/images/photos/triatomineo.jpeg" id="2_44myi"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_b8x45"]
+
+[sub_resource type="Resource" id="Resource_ektn2"]
+script = ExtResource("1_84qko")
+image_title = "TRIATOMÍNEO"
+image = ExtResource("2_44myi")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_b8x45")
+title = "TRIATOMÍNEO"
+description = "TRIATOMÍNEO, CONHECIDO POPULARMENTE COMO \"BARBEIRO\", É UM VETOR BIOLÓGICO QUE SE ALIMENTA DE SANGUE.
+APRESENTA CORPO ACHATADO, PERNAS LONGAS E TAMANHO VARIADO (1 A 3 CM), DEPENDENDO DA ESPÉCIE. ESSE INSETO PODE TRANSMITIR AO HOMEM E OUTROS ANIMAIS O PATÓGENO DA DOENÇA DE CHAGAS ATRAVÉS DE SUAS FEZES."
+images = Array[ExtResource("1_84qko")]([SubResource("Resource_ektn2")])
+puzzle_hint = "SOU INSETO NOTURNO QUE AO SANGUE RESPONDE.
+SOU ASTUTO, QUE NA SOMBRA SE ESCONDE.
+MAL DE CHAGAS, QUE ENFERMIDADE CRUEL!
+POR ONDE PASSA, DEIXA MARCA FIEL."
+answer = "BARBEIRO"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

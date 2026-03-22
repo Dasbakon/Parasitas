@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://di233h2kpttuv"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_btufm"]
+[ext_resource type="Texture2D" uid="uid://pq5lhqt7tiac" path="res://assets/images/photos/mosca_domestica.jpeg" id="2_2wv3h"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_ge5dc"]
+
+[sub_resource type="Resource" id="Resource_btufm"]
+script = ExtResource("1_btufm")
+image_title = "MOSCA DOMÉSTICA"
+subtitle = "(VETOR MECÂNICO)"
+image = ExtResource("2_2wv3h")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_ge5dc")
+title = "MOSCA DOMÉSTICA"
+description = "A MOSCA DOMÉSTICA É UM VETOR MECÂNICO BASTANTE COMUM, PODENDO HABITAR VÁRIOS AMBIENTES. ESSA MOSCA PODE TRANSPORTAR MICRORGANISMOS QUE CAUSAM DOENÇAS EM SUAS PATAS E CERDAS CORPORAIS.
+
+CARACTERÍSTICAS:
+COM CERCA DE 7 MM DE COMPRIMENTO, POSSUEM UM CORPO PEQUENO. APRESENTAM COLORAÇÃO QUE VARIA DO CINZA AO CINZA ESCURO, COM UMA FAIXA AMARELADA NO ABDÔMEN."
+images = Array[ExtResource("1_btufm")]([SubResource("Resource_btufm")])
+puzzle_hint = "NUMA DANÇA FRENÉTICA, A VIDA SE FEZ. NÃO TENHO FRESCURA, VISITO DO LIXO AO PÃO FRANCÊS, DO LEGUME COZIDO À FRUTA MADURA, DO ALIMENTO DOCE E MELADO AO FRIO E SALGADO.
+NO MEU CORPINHO E NOS MEUS PÉS, CARREGO AGENTES QUE PODEM CAUSAR UM GRANDE REVÉS."
+answer = "MOSCA DOMESTICA"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

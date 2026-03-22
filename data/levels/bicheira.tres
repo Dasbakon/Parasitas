@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://d2oj057ow6her"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_04pfl"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_eyh06"]
+[ext_resource type="Texture2D" uid="uid://bv11o6k8y6kie" path="res://assets/images/photos/bicheira.jpeg" id="2_thkg3"]
+
+[sub_resource type="Resource" id="Resource_q7as6"]
+script = ExtResource("1_04pfl")
+image_title = "LARVAS DA MOSCA VAREJEIRA"
+image = ExtResource("2_thkg3")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_eyh06")
+title = "BICHEIRA"
+description = "MIÍASES CAUSADAS POR LARVAS DA MOSCA VAREJEIRA, CAUSAM UMA LESÃO POPULARMENTE CONHECIDA COMO BICHEIRA. ESSAS LARVAS SE ALIMENTAM DE FORMA VORAZ DE TECIDO NECROSADO OU VIVO DO HOSPEDEIRO, PODENDO CAUSAR SÉRIAS INFECÇÕES.
+
+CARACTERÍSTICAS DA LARVA:
+AS LARVAS APRESENTAM COR BRANCO-AMARELADA, PODENDO ATINGIR ATÉ 14 MM"
+images = Array[ExtResource("1_04pfl")]([SubResource("Resource_q7as6")])
+puzzle_hint = "NA MUVUCA DA PELE, FAÇO MEU REDUTO,
+NASCIDO DA MÃE MOSCA, UM DESTINO ASTUTO.
+COM MEUS IRMÃOS BEM JUNTINHOS, NUMA FERIDA FICAMOS,
+TRANSTORNO CAUSAMOS, ONDE NOS ALOJAMOS.
+COM FOME INSACIÁVEL, DEVORAMOS SEM DÓ,
+DEIXAMOS NA PELE, UM SINAL SÓ."
+answer = "BICHEIRA"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

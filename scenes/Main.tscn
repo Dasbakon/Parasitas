@@ -1,0 +1,129 @@
+[gd_scene load_steps=14 format=3 uid="uid://bqusxf8tfpom5"]
+
+[ext_resource type="Script" uid="uid://ci4gxdgr6iukg" path="res://scripts/main.gd" id="1_rvslj"]
+[ext_resource type="Script" uid="uid://bk80284walhf6" path="res://scripts/puzzle_screen_control.gd" id="2_0bbpv"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_rarhs"]
+[ext_resource type="Resource" uid="uid://bp5um1o23koof" path="res://data/levels/level_berne.tres" id="3_vcsgt"]
+[ext_resource type="Resource" uid="uid://ceafvcp6m2kll" path="res://data/levels/mosca_varejeira.tres" id="4_nxtc6"]
+[ext_resource type="Script" uid="uid://bb6y43hnwtdol" path="res://scripts/InfoScreen.gd" id="4_vcsgt"]
+[ext_resource type="Resource" uid="uid://d2oj057ow6her" path="res://data/levels/bicheira.tres" id="5_jlsqs"]
+[ext_resource type="Script" uid="uid://d0tfnkhjtgfdw" path="res://scripts/alphabet_keyboard.gd" id="6_c01mt"]
+[ext_resource type="Resource" uid="uid://di233h2kpttuv" path="res://data/levels/mosca_domestica.tres" id="6_q8u5g"]
+[ext_resource type="Resource" uid="uid://c81ff00kub763" path="res://data/levels/mosca_da_carne.tres" id="7_lhr70"]
+[ext_resource type="Resource" uid="uid://dxljfff6u0rqk" path="res://data/levels/flebotomo.tres" id="8_wp0k4"]
+[ext_resource type="Resource" uid="uid://c4m6tsaiwafv6" path="res://data/levels/triatomineo.tres" id="9_bjd11"]
+
+[sub_resource type="SystemFont" id="SystemFont_c01mt"]
+font_names = PackedStringArray("Verdana")
+font_weight = 600
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_rvslj")
+levels = Array[ExtResource("2_rarhs")]([ExtResource("3_vcsgt"), ExtResource("4_nxtc6"), ExtResource("5_jlsqs"), ExtResource("6_q8u5g"), ExtResource("7_lhr70"), ExtResource("8_wp0k4"), ExtResource("9_bjd11")])
+
+[node name="UICanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="InfoScreenControl" type="Control" parent="UICanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("4_vcsgt")
+
+[node name="ImagesContainer" type="HBoxContainer" parent="UICanvasLayer/InfoScreenControl"]
+editor_description = "
+"
+layout_mode = 0
+offset_left = 175.0
+offset_top = 50.0
+offset_right = 961.0
+offset_bottom = 241.0
+alignment = 1
+
+[node name="InfoText" type="RichTextLabel" parent="UICanvasLayer/InfoScreenControl"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 273.0
+offset_right = 1120.0
+offset_bottom = 512.0
+
+[node name="NextButton" type="Button" parent="UICanvasLayer/InfoScreenControl"]
+visible = false
+layout_mode = 0
+offset_left = 928.0
+offset_top = 536.0
+offset_right = 1120.0
+offset_bottom = 579.0
+text = "PRÓXIMA FASE ➡️"
+
+[node name="PuzzleScreenControl" type="Control" parent="UICanvasLayer"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("2_0bbpv")
+
+[node name="Label" type="Label" parent="UICanvasLayer/PuzzleScreenControl"]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 24.0
+offset_right = 640.0
+offset_bottom = 55.0
+theme_override_fonts/font = SubResource("SystemFont_c01mt")
+theme_override_font_sizes/font_size = 15
+text = "QUEM SOU EU?"
+horizontal_alignment = 1
+
+[node name="Hint" type="RichTextLabel" parent="UICanvasLayer/PuzzleScreenControl"]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 64.0
+offset_right = 960.0
+offset_bottom = 256.0
+bbcode_enabled = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LetterContainer" type="HBoxContainer" parent="UICanvasLayer/PuzzleScreenControl"]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 288.0
+offset_right = 960.0
+offset_bottom = 372.0
+alignment = 1
+
+[node name="Alphabet" type="PanelContainer" parent="UICanvasLayer/PuzzleScreenControl"]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 419.0
+offset_right = 1143.0
+offset_bottom = 638.0
+script = ExtResource("6_c01mt")
+
+[node name="HFlow" type="HFlowContainer" parent="UICanvasLayer/PuzzleScreenControl/Alphabet"]
+layout_mode = 2
+size_flags_vertical = 8
+alignment = 1
+last_wrap_alignment = 2
+
+[node name="CreditsScreenControl" type="Control" parent="UICanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UICanvasLayer/CreditsScreenControl"]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ParabensLabel" type="Label" parent="UICanvasLayer/CreditsScreenControl/VBoxContainer"]
+layout_mode = 2
+text = "PARABÉNS !!!"
+horizontal_alignment = 1
+
+[node name="credits" type="RichTextLabel" parent="UICanvasLayer/CreditsScreenControl/VBoxContainer"]
+layout_mode = 2

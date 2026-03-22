@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://ceafvcp6m2kll"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_tk6ho"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_hf7c6"]
+[ext_resource type="Texture2D" uid="uid://bg2eli2oymdg6" path="res://assets/images/photos/mosca_varejeira.jpeg" id="2_nc5m0"]
+
+[sub_resource type="Resource" id="Resource_3ug3e"]
+script = ExtResource("1_tk6ho")
+image_title = "MOSCA VAREJEIRA"
+image = ExtResource("2_nc5m0")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_hf7c6")
+title = "MOSCA VAREJEIRA"
+description = "INFECÇÕES NA PELA CAUSADAS PELAS LARVAS DESSA MOSCA (MIÍASES) RESULTAM EM LESÕES QUE PROVOCAM INCÔMODO E DOR NO HOSPEDEIRO. A MOSCA VAREJEIRA MEDE APROXIMADAMENTE 8 MM E TEM UMA COLORAÇÃO VERDE COM REFLEXOS AZUL-METÁLICOS EM TODO O CORPO. "
+images = Array[ExtResource("1_tk6ho")]([SubResource("Resource_3ug3e")])
+puzzle_hint = "CAUSO REPULSA NÃO NEGO,
+NÃO LIGO NO QUE QUE VÃO FALAR,
+E DAÍ, EU ME ACHO BELO!
+ZUMBINDO VOU LIVRE A VOAR.
+VOU EM BUSCA DO MAL CHEIRO, COM MEU CORPO VERDE METÁLICO A BRILHAR. SOU A MOSCA QUE NÃO TEM PARADEIRO,
+QUAL O MEU NOME: VÁ DESVENDAR."
+answer = "MOSCA VAREJEIRA"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

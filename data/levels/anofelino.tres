@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=5 format=3 uid="uid://xawfpuusvglp"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_3tedo"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_5tine"]
+[ext_resource type="Texture2D" uid="uid://j5bjx5lmeruk" path="res://assets/images/photos/anofelino.jpeg" id="2_he0qq"]
+
+[sub_resource type="Resource" id="Resource_3tedo"]
+script = ExtResource("1_3tedo")
+image_title = "ANOFELINO"
+image = ExtResource("2_he0qq")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_5tine")
+title = "ANOFELINO"
+description = "ESSE VETOR BIOLÓGICO É CONHECIDO POPULARMENTE COMO MOSQUITO PREGO DEVIDO AO SEU MODO DE POUSO, NO QUAL O CORPO FICA PERPENDICULAR AO SUPORTE.
+
+O ANOFELINO POSSUI ASAS MANCHADAS E UM CORPO PEQUENO, COM APROXIMADAMENTE 5 A 7 MM DE COMPRIMENTO. ASSIM COMO O MOSQUITO DA DENGUE, ELE DEPOSITA SEUS OVOS EM ÁGUA.
+
+NA IMAGEM À ESQUERDA ESTÁ O MACHO E À DIREITA, A FÊMEA, QUE É O VETOR BIOLÓGICO RESPONSÁVEL PELA TRANSMISSÃO DA MALÁRIA."
+images = Array[ExtResource("1_3tedo")]([SubResource("Resource_3tedo")])
+puzzle_hint = "PEQUENO E SAGAZ, PELO MEU MODO DE POUSO
+MEU NOME SE FAZ, MOSQUITO-PREGO,
+NAS NOITES QUENTES, MEU VOO LIGEIRO,
+ESPALHO O PARASITA QUE CAUSA A MALÁRIA,
+UM MAL VERDADEIRO."
+answer = "ANOFELINO"
+metadata/_custom_type_script = "uid://daak30y1cux8o"

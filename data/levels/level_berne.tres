@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=7 format=3 uid="uid://bp5um1o23koof"]
+
+[ext_resource type="Script" uid="uid://bhph5ocye152n" path="res://scripts/resources/TopImage.gd" id="1_5bkoa"]
+[ext_resource type="Script" uid="uid://daak30y1cux8o" path="res://scripts/resources/LevelData.gd" id="2_5bkoa"]
+[ext_resource type="Texture2D" uid="uid://b54eg1vbuli3r" path="res://assets/images/photos/mosca_berneira.jpeg" id="2_ih877"]
+[ext_resource type="Texture2D" uid="uid://dveb8awt0l1f6" path="res://assets/images/photos/berne.jpeg" id="3_ih877"]
+
+[sub_resource type="Resource" id="Resource_ih877"]
+script = ExtResource("1_5bkoa")
+image_title = "MOSCA BERNEIRA"
+subtitle = "ADULTO"
+image = ExtResource("2_ih877")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[sub_resource type="Resource" id="Resource_loq3i"]
+script = ExtResource("1_5bkoa")
+image_title = "BERNE"
+subtitle = "LARVA"
+image = ExtResource("3_ih877")
+metadata/_custom_type_script = "uid://bhph5ocye152n"
+
+[resource]
+script = ExtResource("2_5bkoa")
+title = "Berne"
+description = "O BERNE É A LARVA DA MOSCA BERNEIRA, RESPONSÁVEL POR UMA FORMA DE MIÍASE QUE É DOLOROSA, DEVIDO AO FATO DESSA LARVA SE ALIMENTAR DOS TECIDOS DO HOSPEDEIRO. ALÉM DISSO, A PRESENÇA DE FILEIRAS DE ESPINHOS CURVOS AO LONGO DO CORPO DO BERNE, O MANTÉM FORTEMENTE PRESO NO LOCAL DA LESÃO, O QUEPODE LEVAR A COMPLICAÇÕES GRAVES SE O TRATAMENTO NÃO FOR REALIZADO DE FORMA ADEQUADA.
+
+CARACTERÍSTICAS MORFOLÓGICAS DA MOSCA BERNEIRA: É UMA MOSCA ROBUSTA QUE MEDE 12MM. TÊM APARELHO BUCAL ATROFIADO. A CABEÇA E OS OLHOS SÃO MARRONS, O TÓRAX CINZA-AMARRONZADO E O ABDOME AZUL METÁLICO. 
+
+CARACTERÍSTICAS DO BERNE: COLORAÇÃO LEITOSA. CORPO EM FORMA DE GOTA E RECOBERTO COM ESPINHOS."
+images = Array[ExtResource("1_5bkoa")]([SubResource("Resource_ih877"), SubResource("Resource_loq3i")])
+puzzle_hint = "NOS VALES DO CORPO, UMA LARVA DE MOSCA FAZ SUA ROTA.
+SE ENTERRA NA PELE, COM SEUS ESPINHOS EM FORMA DE GOTA. ALI SE ESCONDE, SEM FAZER ALARDE. 
+TRAZ DOR E INCÔMODO - É VISITA COVARDE!"
+answer = "BERNE"
