@@ -90,7 +90,8 @@ func validate_word():
 		print("PALAVRA CORRETA")
 		keyboard.set_process(false) 
 		# Aguarda um pouco para o jogador ver o resultado e avança
-		await get_tree().create_timer(1.0).timeout
+		#await get_tree().create_timer(1.0).timeout
+		await win_effect()
 		EventBus.emit_signal("level_completed")
 		
 		for slot in letter_container.get_children():
@@ -98,8 +99,56 @@ func validate_word():
 	else:
 		find_next_available_slot()
 		return
+
+func win_effect():
+	# Criar 8 explosões em sequência
+	for i in range(8):
+		# Posição aleatória na tela (ajuste os valores conforme o tamanho do seu jogo)
+		var random_pos = Vector2(
+			randf_range(200, 1000), 
+			randf_range(100, 500)
+		)
+		_create_explosion(random_pos)
+		
+		# Pequeno atraso entre uma explosão e outra para não disparar tudo junto
+		await get_tree().create_timer(0.3).timeout
+
+func _create_explosion(pos: Vector2):
+	var colors = [Color.YELLOW, Color.CYAN, Color.MAGENTA, Color.LIME_GREEN, Color.ORANGE_RED]
+	var explosion_color = colors.pick_random()
 	
-	# Bloqueia o teclado para não haver mais cliques
+	for j in range(20):
+		var particle = ColorRect.new()
+		particle.custom_minimum_size = Vector2(8, 8)
+		particle.color = explosion_color
+		particle.position = pos
+		particle.pivot_offset = Vector2(4, 4)
+		
+		add_child(particle)
+		
+		var angle = randf_range(0, TAU)
+		var distance = randf_range(100, 300)
+		var target_pos = pos + Vector2(cos(angle), sin(angle)) * distance
+		
+		var tween = create_tween()
+		tween.set_parallel(true)
+		
+		# --- CORREÇÃO AQUI ---
+		# Usamos TRANS_QUAD (ou TRANS_SINE) e EASE_OUT
+		tween.tween_property(particle, "position", target_pos, 1.0)\
+			.set_trans(Tween.TRANS_QUAD)\
+			.set_ease(Tween.EASE_OUT)
+		
+		tween.tween_property(particle, "modulate:a", 0.0, 1.0)
+		tween.tween_property(particle, "rotation_degrees", randf_range(-180, 180), 1.0)
+		
+		# Efeito de queda (gravidade)
+		tween.set_parallel(false)
+		tween.tween_property(particle, "position:y", target_pos.y + 100, 1.0)\
+			.set_trans(Tween.TRANS_SINE)\
+			.set_ease(Tween.EASE_IN)
+		
+		tween.tween_callback(particle.queue_free)
 	
 func _on_key_clicked(letter):
 	current_slot.label.text = letter

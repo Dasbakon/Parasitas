@@ -6,3 +6,4 @@ signal level_completed
 signal change_state(new_state)
 signal change_focus(index)
 signal game_ended
+signal game_started

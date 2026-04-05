@@ -1,6 +1,6 @@
 extends Control
 
-@export var tempo_para_continuar: float = 0.0
+@export var tempo_para_continuar: float
 
 @onready var images_container: HBoxContainer = $ImagesContainer
 @onready var info_text: RichTextLabel = $InfoText
@@ -10,6 +10,7 @@ var read_timer: Timer
 var active_tween: Tween # Guardamos o tween para poder pará-lo se o setup for chamado de novo
 
 func _ready() -> void:
+	images_container.alignment = BoxContainer.ALIGNMENT_CENTER
 	# Criamos o timer uma única vez
 	read_timer = Timer.new()
 	add_child(read_timer)
@@ -40,20 +41,28 @@ func setup(data: LevelData):
 		var image_texture = TextureRect.new()
 		var subtitle_label = Label.new()
 		
+		
 		images_container.add_child(vbox)
 		vbox.add_child(title_label)
 		vbox.add_child(image_texture)
 		
 		if img.subtitle:
-			vbox.add_child(subtitle_label)
 			subtitle_label.text = img.subtitle
+			subtitle_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			subtitle_label.add_theme_color_override("font_color", Color.BLACK)
+			vbox.add_child(subtitle_label)
 			
 		title_label.text = img.image_title
+		title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		title_label.add_theme_color_override("font_color", Color.BLACK)
+		
 		image_texture.texture = img.image
 		image_texture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		image_texture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		image_texture.custom_minimum_size = Vector2(150.0, 150.0)
 	
+		vbox.alignment = BoxContainer.ALIGNMENT_CENTER
+		
 	info_text.text = data.description
 	info_text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		

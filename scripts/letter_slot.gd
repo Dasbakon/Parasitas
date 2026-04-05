@@ -12,13 +12,15 @@ var slot_index = 0
 var style_ativo: StyleBoxFlat
 var validated = false
 var is_right = false
-var old_color = Color(1,1,1)
+var old_color = Color(0,0,0)
+var old_border_color: Color
 
 func _ready() -> void:
 	label_panel.gui_input.connect(_on_gui_input)
 	label.text = ""
 	style_ativo = label_panel.get_theme_stylebox("panel").duplicate()
 	label_panel.add_theme_stylebox_override("panel", style_ativo)
+	old_border_color = style_ativo.border_color
 
 func set_correct(is_correct: bool):
 	if is_correct:
@@ -29,11 +31,21 @@ func set_correct(is_correct: bool):
 		is_right = false
 
 func set_green():
-	label_panel.modulate = Color(0.0, 1.0, 0.0, 1.0)
-	old_color = label_panel.modulate
+	var green = Color(0.0, 0.8, 0.0, 1.0)
+	label_panel.modulate = green
+	style_ativo.border_color = green.lightened(0.5)
+	old_border_color = green
+	old_color = green
+	style_ativo.border_blend = true
+
 func set_red():
-	label_panel.modulate = Color(0.8, 0.0, 0.0, 1.0)
-	old_color = label_panel.modulate
+	var red = Color(0.8, 0.0, 0.0, 1.0)
+	label_panel.modulate = red
+	style_ativo.border_color = red.lightened(0.5)
+	old_color = red
+	old_border_color = red
+	style_ativo.border_blend = true
+	
 
 func set_symbol(letter):
 	icon.texture = AlphabetMap.mapa.get(letter)
@@ -43,13 +55,13 @@ func set_letter(letter):
 
 func set_active(is_active: bool):
 	if is_active:
-		label_panel.modulate = Color(1.5, 1.5, 1)
+		style_ativo.border_color = Color(1.5, 1.5, 0.5)
 		style_ativo.border_width_bottom = 5
 		style_ativo.border_width_left = 5
 		style_ativo.border_width_right = 5
 		style_ativo.border_width_top = 5
 	else:
-		label_panel.modulate = old_color
+		style_ativo.border_color = old_border_color
 		style_ativo.border_width_bottom = 3
 		style_ativo.border_width_left = 3
 		style_ativo.border_width_right = 3
